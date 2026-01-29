@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qosimjon Vohidov - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="menu" id="menu">
+      <a href="#" onclick="showSection('about')">Malumot</a>
+      <a href="#" onclick="showSection('skills')">Skills</a>
+      <a href="#" onclick="showSection('portfolio')">Portfolio</a>
+      <a href="#" onclick="showSection('contact')">Kontakt</a>
+    </div>
+  </nav>
+
+  <!-- ================= PAGE TITLE ================= -->
+  <header class="hero" id="hero">
+    <h1 class="page-title">Qosimjon Vohidov Portfolio</h1>
+  </header>
+
+  <!-- ================= ABOUT ME ================= -->
+  <section id="about" style="display:none;">
+    <img src="picture.HEIC" alt="mening suratim" id="myPicture">
+    <p>Salom! Men Qosimjonman, 20 yoshda. Frontend va web development bo‘yicha o‘rganyapman.</p>
+    <p class="about">Men tajribali barmenman. Klassik va zamonaviy kokteyllarni balans bilan tayyorlayman.</p>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" style="display:none;">
+    <h2>Skills / Texnologiyalar</h2>
+    <ul>
+      <li>HTML5, CSS3, JavaScript</li>
+      <li>Responsive Web Design</li>
+      <li>DOM Manipulation</li>
+      <li>Multimedia Integration (Images, Video)</li>
+      <li>Portfolio Layouts</li>
+    </ul>
+  </section>
+
+  <!-- ================= PORTFOLIO ================= -->
+  <section id="portfolio" style="display:none;">
+    <h2>Portfolio</h2>
+    <video class="my-video" src="video.MOV" autoplay muted loop playsinline controls></video>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" style="display:none;">
+    <h2>Kontakt</h2>
+
+    <div class="contact-card">
+      <p>Telefon:</p>
+      <a href="tel:+998938087210">+998 93 808 72 10</a>
+    </div>
+
+    <div class="contact-card">
+      <p>Instagram:</p>
+      <a href="https://instagram.com/barmen_ottoman" target="_blank">@barmen_ottoman</a>
+    </div>
+
+    <div class="contact-card">
+      <p>Telegram:</p>
+      <a href="#" id="tg">Zaphirion</a>
+    </div>
+  </section>
+
+  <!-- ================= IMAGE MODAL ================= -->
+  <div id="imgModal">
+    <span id="close">&times;</span>
+    <img id="modalImg">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

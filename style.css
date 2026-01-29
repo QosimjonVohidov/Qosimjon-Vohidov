@@ -1,0 +1,176 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: clamp(14px, 2vw, 20px);
+  text-align: center;
+  padding: 0 20px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  margin: 0;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  padding: 10px 20px;
+  border-radius: 0 0 10px 10px; 
+}
+
+.menu {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+.menu a:hover {
+  background-color: #ff6b6b;
+}
+
+/* ================= HERO / PAGE TITLE ================= */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+}
+
+.page-title {
+  font-size: clamp(30px, 5vw, 60px);
+  font-weight: bold;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  transition: all 0.5s ease;
+}
+
+/* ================= SECTIONS ================= */
+section {
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  color: white;
+}
+
+#myPicture {
+  width: 150px;
+  max-width: 90%;
+  border-radius: 15px;
+  margin: 20px auto;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#myPicture:hover { transform: scale(1.2); }
+
+.about {
+  color: white;
+  padding: 20px;
+  font-size: 18px;
+}
+
+/* ================= BUTTONS ================= */
+button {
+  background-color: #ff6b6b;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 10px 0 40px;
+}
+
+button:hover {
+  background-color: #ff3b3b;
+  transform: scale(1.05);
+}
+
+#contact a {
+  color: #ff6b6b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* ================= CONTACT CARD ================= */
+.contact-card {
+  background-color: rgba(255,255,255,0.1);
+  border: 2px solid #ff6b6b;
+  padding: 15px 20px;
+  margin: 15px auto;
+  border-radius: 10px;
+  max-width: 300px;
+  text-align: center;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.contact-card:hover {
+  transform: scale(1.05);
+  background-color: rgba(255,255,255,0.2);
+}
+
+.contact-card a {
+  display: block;
+  color: #ff6b6b;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 5px;
+  padding: 5px 0;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+
+/* ================= VIDEO ================= */
+.my-video {
+  width: 360px;
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto;
+  display: block;
+}
+
+/* ================= IMAGE MODAL ================= */
+#imgModal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+#imgModal img {
+  max-width: 90%;
+  max-height: 90%;
+}
+
+#close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: white;
+  font-size: 32px;
+  cursor: pointer;
+}
